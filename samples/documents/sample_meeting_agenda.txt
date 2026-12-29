@@ -1,0 +1,62 @@
+AI Meeting Manager - Sample Meeting Agenda
+==========================================
+
+Meeting Title: Q4 Product Planning Review
+Date: December 15, 2024
+Time: 2:00 PM - 3:30 PM
+Location: Conference Room A / Zoom
+Meeting ID: 123-456-789
+
+Attendees:
+- John Smith (Product Manager)
+- Sarah Johnson (Engineering Lead)
+- Mike Chen (Design Lead)
+- Lisa Rodriguez (Marketing Manager)
+- David Kim (Sales Director)
+
+Agenda Items:
+1. Q3 Performance Review (15 minutes)
+   - Key metrics and achievements
+   - Areas for improvement
+   - Budget utilization
+
+2. Q4 Product Roadmap (30 minutes)
+   - New feature priorities
+   - Technical debt reduction
+   - Resource allocation
+
+3. Market Analysis Update (20 minutes)
+   - Competitive landscape
+   - Customer feedback trends
+   - Market opportunities
+
+4. Resource Planning (15 minutes)
+   - Team capacity
+   - Hiring priorities
+   - Training needs
+
+5. Action Items & Next Steps (10 minutes)
+   - Assign responsibilities
+   - Set deadlines
+   - Schedule follow-up meetings
+
+Pre-meeting Preparation:
+- Review Q3 performance dashboard
+- Prepare feature prioritization matrix
+- Analyze customer survey results
+- Review budget vs. actual spending
+
+Meeting Objectives:
+- Align on Q4 priorities
+- Identify resource gaps
+- Establish clear action items
+- Ensure cross-functional collaboration
+
+Notes:
+- All attendees should come prepared with their department updates
+- Meeting will be recorded for team members who cannot attend
+- Follow-up meeting scheduled for January 5th, 2025
+
+Contact Information:
+- Meeting Organizer: John Smith (john.smith@company.com)
+- Technical Support: IT Helpdesk (helpdesk@company.com)

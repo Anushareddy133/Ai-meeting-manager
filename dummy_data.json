@@ -1,0 +1,68 @@
+{
+  "test_credentials": {
+    "user2": {
+      "email": "user1@test.com",
+      "password": "password123",
+      "role": "customer",
+      "name": "Test User 1"
+    },
+    "user3": {
+      "email": "user2@test.com",
+      "password": "password123",
+      "role": "organizer",
+      "name": "Test User 2"
+    },
+    "user4": {
+      "email": "user3@test.com",
+      "password": "password123",
+      "role": "admin",
+      "name": "Test User 3"
+    },
+    "user5": {
+      "email": "user4@test.com",
+      "password": "password123",
+      "role": "customer",
+      "name": "Test User 4"
+    },
+    "user6": {
+      "email": "user5@test.com",
+      "password": "password123",
+      "role": "organizer",
+      "name": "Test User 5"
+    }
+  },
+  "accounts": [
+    {
+      "id": "28b25c98-54d7-4144-af45-40a4bc168b80",
+      "name": "Test User 1",
+      "email": "user1@test.com",
+      "role": "customer"
+    },
+    {
+      "id": "681ed27e-e825-4f9a-85e6-4c1ed9d31527",
+      "name": "Test User 2",
+      "email": "user2@test.com",
+      "role": "organizer"
+    },
+    {
+      "id": "572f304a-d6b5-4083-8ff0-1d90bf6a7ead",
+      "name": "Test User 3",
+      "email": "user3@test.com",
+      "role": "admin"
+    },
+    {
+      "id": "46625718-1bac-4a78-92f2-09b773476b68",
+      "name": "Test User 4",
+      "email": "user4@test.com",
+      "role": "customer"
+    },
+    {
+      "id": "5f1b2f12-cfad-4363-b5be-dc78697f3f1d",
+      "name": "Test User 5",
+      "email": "user5@test.com",
+      "role": "organizer"
+    }
+  ],
+  "meetings": [],
+  "files": []
+}

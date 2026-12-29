@@ -1,0 +1,73 @@
+AI Meeting Manager - Sample Meeting Minutes
+==========================================
+
+Meeting Title: Q4 Product Planning Review
+Date: December 15, 2024
+Time: 2:00 PM - 3:30 PM
+Duration: 1 hour 30 minutes
+Location: Conference Room A / Zoom
+Meeting ID: 123-456-789
+
+Attendees Present:
+✓ John Smith (Product Manager) - Present
+✓ Sarah Johnson (Engineering Lead) - Present
+✓ Mike Chen (Design Lead) - Present
+✓ Lisa Rodriguez (Marketing Manager) - Present
+✓ David Kim (Sales Director) - Present
+
+Meeting Summary:
+The team conducted a comprehensive review of Q3 performance and planned strategic initiatives for Q4. Key focus areas included product roadmap prioritization, resource allocation, and market positioning strategies.
+
+Key Discussion Points:
+
+1. Q3 Performance Review
+   - Achieved 95% of planned deliverables
+   - Customer satisfaction increased by 12%
+   - Budget utilization at 98% (within acceptable range)
+   - Identified need for better cross-team communication
+
+2. Q4 Product Roadmap
+   - Priority 1: Mobile app redesign (Sarah to lead)
+   - Priority 2: AI-powered analytics dashboard (Mike to lead)
+   - Priority 3: Integration with third-party tools (John to coordinate)
+   - Technical debt reduction: 20% reduction target
+
+3. Market Analysis
+   - Competitor X launched similar features
+   - Customer feedback shows strong demand for mobile improvements
+   - New market segment identified in healthcare sector
+   - Pricing strategy review needed
+
+4. Resource Planning
+   - Need 2 additional developers for mobile team
+   - Design team capacity sufficient for Q4
+   - Marketing budget increase approved
+   - Training budget allocated for AI/ML skills
+
+Action Items:
+1. Sarah Johnson - Complete mobile app wireframes by Dec 22
+2. Mike Chen - Research AI analytics tools by Dec 20
+3. Lisa Rodriguez - Prepare healthcare market analysis by Dec 25
+4. David Kim - Review pricing strategy with finance team by Dec 18
+5. John Smith - Schedule technical architecture review meeting
+
+Decisions Made:
+- Approved mobile app redesign project
+- Allocated additional budget for healthcare market research
+- Agreed on bi-weekly cross-functional sync meetings
+- Confirmed Q4 hiring plan for 2 developers
+
+Next Meeting:
+- Date: January 5, 2025
+- Time: 2:00 PM - 3:00 PM
+- Focus: Progress review on action items
+
+Meeting Notes:
+- Strong team alignment on priorities
+- Concerns raised about timeline feasibility
+- Need for clearer communication channels established
+- All team members committed to Q4 goals
+
+Prepared by: AI Meeting Manager
+Date: December 15, 2024
+Status: Final
